@@ -1,5 +1,8 @@
 # ClaimShield Nexus
 
+> **About this fork.** ClaimShield Nexus was our team's project for the Acentra Health Hackathon 2026 (problem statement 3), where we placed in the top 10.
+> Team: Panshul Arora, Naman Rai, Aaditey Nim and Aarati Deshmukh. The original repository is [panshularora/ACENTRA_ClaimShield_Nexus](https://github.com/panshularora/ACENTRA_ClaimShield_Nexus).
+
 Post-adjudication SIU platform for Medicaid-like FWA: synthetic extract, hash-chained audit, cookie JWT + RBAC auth, rules + peer anomaly + graph cases, capacity knapsack queue.
 
 This repository contains the backend, auth, product docs, and the SIU frontend (queue, worklist, investigation workspace).
